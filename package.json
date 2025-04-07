@@ -11,7 +11,7 @@
     "gatsby": "PARCEL_WORKERS=0 gatsby",
     "develop": "npm run gatsby -- develop",
     "develop:ssr": "GATSBY_DEV_SSR=true npm run develop",
-    "build": "npm run gatsby -- build --verbose --log-pages",
+    "build": "node init && npm run gatsby -- build --verbose --log-pages",
     "clean": "npm run gatsby -- clean",
     "serve": "npm run gatsby -- serve",
     "lint": "eslint \"**/*.{js,mjs,mdx}\"",
@@ -65,7 +65,7 @@
     "react-dom": "^18.2.0",
     "react-focus-on": "^3.9.1",
     "remark-frontmatter": "^5.0.0",
-    "remark-gfm": "^3.0.1",
+    "remark-gfm": "^4.0.1",
     "styled-components": "^5.3.11",
     "styled-system": "^5.1.5"
   },
