@@ -43,5 +43,5 @@
 !cli-cache.json
 tap-testdir*/
 !/cli/
-config.bat
 node_modules
+config.bat
