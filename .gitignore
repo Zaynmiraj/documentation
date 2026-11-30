@@ -44,4 +44,4 @@
 tap-testdir*/
 !/cli/
 node_modules
-.env*
+config.bat
